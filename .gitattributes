@@ -1,0 +1,2 @@
+# keep the contact file exactly as phones expect it
+*.vcf -text
